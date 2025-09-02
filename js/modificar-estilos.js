@@ -1,15 +1,27 @@
-//manipulaciond eestilos de un elemnto unico
+//MANIPULACIÓN DE ESTILOS DE UN ELEMENTO UNICO
 // bacgount, color del texto, tamano de la funete, alineado al centro
-const changeCositas = document.getElementById('estilo-unico');
-changeCositas.style.color = "yellow"
-changeCositas.style.fontSize = "45px"
-changeCositas.style.background = "green"
-////cambiar contenidos a elemnetos multiples teniendo en cuenta el contenersor padre
-const changeEstilos = document.querySelectorAll('#estilos .caja');
-changeEstilos.forEach((changeEstilos, index) => {
-   changeEstilos.style.border = "2px solid blue"
+const caja = document.getElementById("estilo-unico");
 
-})
-//manipulacion de clases 
 
-changeCositas.classList.add("active");
+caja.style.background = "#000000";
+caja.style.color = "#b21414ff";
+caja.style.fontSize = "25px";
+caja.style.textAlign = "center";
+
+
+//CAMBIAR ESTILOS A ELEMENTOS MULTIPLES TENIENDO EN CUENTA EL CONTENEDOR PADRE
+
+const cajasEstilos = document.querySelectorAll("#estilos .caja")
+
+cajasEstilos.forEach((caja, index) => {
+
+   caja.style.border = "5px dashed #b21414ff"; 
+}
+
+);
+
+//MANIPULACIÓN DE CLASES
+
+caja.classList.add("active");
+
+
