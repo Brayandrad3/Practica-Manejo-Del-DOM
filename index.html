@@ -4,41 +4,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manipulacion del Dom</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Practica DOM</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
+
+
+    <!-- CONTENIDOS -->
+
     <section id="contenidos">
-        <h2>Manipulacion de contenidos</h2>
-        <div id="caja-unica" class="caja">Texto original en una caja</div>
-        <div class="caja caja-contenidos">Caja con texto numero 1</div>
-        <div class="caja caja-contenidos">Caja con texto numero 2</div>
-        <div class="caja caja-contenidos">Caja con texto numero 3</div>
+
+        <h2>Manipulación De Contenidos</h2>
+        <div id="caja-unica" class="caja">Texto original en una caja unica</div>
+        <div class="caja caja-contenidos">Caja con texto número 1</div>
+        <div class="caja caja-contenidos">Caja con texto número 2</div>
+        <div class="caja caja-contenidos">Caja con texto número 3</div>
 
     </section>
     <hr>
+
+    <!-- ESTILOS Y CLASES -->
     <section id="estilos">
-        <h2 id="titulo-2">Manipulación de estilos y clases</h2>
+
+        <h2 id="titulo2">Manipulación de Estilos y Clases</h2>
         <div id="estilo-unico" class="caja">Soy una caja que cambiará de color</div>
         <div class="caja">Otra caja editable con clases</div>
-        <div class="caja">Mas cajas para manipular estilos</div>
+        <div class="caja">Más cajas para manipular estilos</div>
+
     </section>
     <hr>
+
+    <!-- ATRIBUTOS -->
     <section id="atributos">
-        <h2>manipulacion de atributos</h2>
-        <a href="facebook.com">Facebook Visitalo</a>
-        <button id="boton-unico" class="boton">Clic aqui</button>
-        <button class="boton" disabled>boton deshabilitado</button>
-        <img id="imagen-unica" src="img/img 2.jpeg" alt="imagen de prueba">
-        <img class="imagen-grupo" src="img/img 3.jpeg" alt="imagen pequena 1">
-        <img class="imagen-grupo" src="img/img 3.jpeg" alt="imagen pequena 2">
+
+        <h2>Manipulación De Atributos</h2>
+
+        <a id="btn-facebook" href="facebook.com" target="_blank">Visita Mi Facebook</a>
+
+        <button id="boton-unico" class="boton">Clic Aqui</button>
+        <button class="boton" disabled>Boton Deshabilitado</button>
+        <img id="imagen-unica" src="img/03fea92d0fa26cb0387d64ce5bb906ee.jpg">
+        <img class="imagen-grupo" src="img/paisaje-de-montana-con-escena-de-estilo-fantasia.jpg" alt="Imagen pequeña 1">
+        <img class="imagen-grupo" src="img/paisaje-de-montana-con-escena-de-estilo-fantasia.jpg" alt="Imagen pequeña 2">
 
     </section>
 
+    <script src="js/contenidos.js"></script>
+    <script src="js/modificar-estilos.js"></script>
+    <script src="js/manipularAtributos.js"></script>
 
-        <script src="js/contenidos.js"></script>
-        <script src="js/modificar-estilos.js"></script>
 </body>
 
 </html>

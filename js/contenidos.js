@@ -1,28 +1,33 @@
-///cambiar contenidos a elemnetos unicos 
+
+//CAMBIAR CONTENIDOS A ELEMENTOS ÚNICOS
+
+const cajaUnica = document.getElementById("caja-unica");
+const titulo = document.querySelector("#titulo2");
 
 
-const cajaUnica = document.getElementById('caja-unica');
-
-cajaUnica.innerText = "cambio en el texto n1 con inner text"
-cajaUnica.innerHTML = "cambio en el texto n2 con inner Html"
-cajaUnica.textContent = "cambio en el texto n3 con text content"
+cajaUnica.innerText = "Cambio en el texto #1 con innerText"
+cajaUnica.innerHTML = "Cambio en el texto #2 con innerHTML"
+cajaUnica.textContent = "Cambio en el texto #3 con textContent"
 
 
-const estiloClase = document.querySelector('#titulo-2')
 
-estiloClase.textContent = "manipulacion de estilos ccss y clases"
-
-//cambiar contenidos a elemnetos multiples
-const cajita = document.querySelectorAll('.caja-contenidos')
-
-cajita.forEach((cajita, index) => {
-    cajita.textContent = 'caja multiple' + index;
-    cajita.style.color = "red"
-    cajita.style.fontSize = "45px";
-    cajita.style.textAlign = "center"
+titulo.innerText = "Manipulación de Estilos CSS y Clases"
 
 
-})
+//CAMBIAR CONTENIDOS A ELEMENTOS MULTIPLES
+
+const cajas = document.querySelectorAll(".caja-contenidos");
+
+cajas.forEach((caja, index) => {
+
+    caja.textContent = "Caja Multiple #" + index;
+    caja.style.color = "#b21414ff";
+    caja.style.fontSize = "30px"; 
+    caja.style.textAlign = "center";
+
+}
+
+);
 
 // for para un limite en especifico
 //foreach para todos . ambos se repiten, a nivel de arreglos se utiliza el FOR cuando me interesa definir un limite en la cantidad de veces que se repite esa ejecucion.
