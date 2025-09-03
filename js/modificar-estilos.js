@@ -15,7 +15,7 @@ const cajasEstilos = document.querySelectorAll("#estilos .caja")
 
 cajasEstilos.forEach((caja, index) => {
 
-   caja.style.border = "5px dashed #b21414ff"; 
+   caja.style.border = "2px dashed #b21414ff"; 
 }
 
 );
